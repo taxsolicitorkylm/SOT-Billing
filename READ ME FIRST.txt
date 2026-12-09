@@ -1,0 +1,67 @@
+SAGA OF THREADS BILLING  -  Windows (no installation needed)
+============================================================
+
+WHAT YOU NEED
+  A Windows computer with Microsoft Edge (already in Windows 10/11)
+  or Google Chrome. No internet needed after copying.
+
+1. COPY THE FOLDER
+   Copy this whole "Saga of Threads Billing" folder to a safe place,
+   for example  D:\Saga of Threads Billing
+   (Do not keep it inside the Downloads folder or the ZIP file.)
+
+2. PUT THE ICON ON THE DESKTOP
+   Double-click  "Create Desktop Icon.bat"
+   A "Saga of Threads Billing" icon with the logo appears on the Desktop.
+   (If Windows shows "Windows protected your PC", click More info > Run anyway.)
+   You can also open the app any time with "Open Saga of Threads Billing.bat".
+
+3. FIRST TIME ONLY - CHOOSE THE DATA FOLDER
+   Double-click the desktop icon. Click "Choose data folder" and select the
+   "Data" folder inside "Saga of Threads Billing" (or any folder you like).
+   Click "Select folder", then "Allow" / "Save changes" when asked.
+   All your bills are saved there in the file  SagaOfThreads-data.json
+
+   Each time you open the app, Windows may ask once more:
+   click "Open my data" and then "Allow".
+
+4. DAILY USE
+   Sales bill  - make the customer invoice, Save bill, Save PDF, Send on WhatsApp.
+                 PAYMENTS: add one line per payment (date, mode, amount).
+                 Credit sale = no payment line. When the customer pays later,
+                 open the bill from Registers, click "+ Add payment", Save.
+                 The "Balance" button fills the remaining amount.
+   Purchase    - enter supplier bills (supplier, bill no, items, freight).
+   Registers   - list of all sales / purchase bills; click one to edit or reprint.
+   Items & stock - item list, opening stock, current stock and stock value.
+                 Groups can be added, renamed or deleted here. A group with
+                 sales/purchases cannot be deleted ("Group is not empty").
+   Reports     - Sales Invoice Report, Sales item-wise & group-wise summary,
+                 Purchase Report, Purchase item-wise summary, Payments received,
+                 Payments made, Closing Stock.
+                 Choose the dates, then "Save as Excel" or "Save as PDF".
+                 The first time, you choose the folder for reports
+                 (for example the "Reports" folder here). Bill PDFs go into
+                 Reports\Invoices and Reports\Purchases.
+   Settings    - change data / reports folder, Backup now, Restore backup.
+
+5. OPENING STOCK
+   Before starting, enter the stock you already have in "Items & stock"
+   (item name, group, unit, selling rate, opening qty and cost rate).
+   Closing stock = Opening + Purchases - Sales, valued at average cost.
+
+6. PDF LINK IN WHATSAPP (optional, one-time setup)
+   To send customers a link that downloads their invoice PDF, follow
+   "WhatsApp PDF link setup\HOW TO SET UP.txt" (about 5 minutes).
+
+7. BACKUP  (very important)
+   A dated copy is saved automatically every day in  Data\Backups.
+   Also copy the whole "Data" folder to a pen drive or Google Drive
+   regularly. To move to a new computer: copy the whole
+   "Saga of Threads Billing" folder (with Data) and repeat step 2.
+
+8. REMOVE
+   Delete the desktop icon and the folder. (Keep a copy of the Data
+   folder if you want your bills.)
+
+Note: use the app on one computer at a time so bill numbers stay in order.

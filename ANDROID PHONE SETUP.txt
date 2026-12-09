@@ -1,0 +1,54 @@
+SAGA OF THREADS BILLING ON AN ANDROID PHONE
+===========================================
+The same app works on Android. It installs from Google Chrome like a normal
+app (icon on the home screen) and works without internet after installing.
+
+STEP 1 - PUT THE APP ONLINE (one time, free, about 10 minutes - use a computer)
+ 1. Go to https://github.com and create a free account
+    (use sagaofthreads2026@gmail.com).
+ 2. Click "+" (top right) > "New repository". Name: sot-billing.
+    Choose "Public". Click "Create repository".
+ 3. Click the link "uploading an existing file".
+ 4. Open the "app" folder (inside "Saga of Threads Billing") and select
+    EVERYTHING inside it (index.html, logos.js, manifest.webmanifest, sw.js
+    and the folders lib, fonts, icons). Drag them into the GitHub page.
+    Click "Commit changes".
+ 5. Open "Settings" > "Pages". Under "Branch" choose "main" and "/ (root)".
+    Click "Save". Wait 1-2 minutes, refresh the page. Your app address shows:
+        https://<your-username>.github.io/sot-billing/
+ Only the program is public. Your bills are NEVER uploaded there - they stay
+ on each phone.
+
+STEP 2 - INSTALL ON THE PHONE
+ 1. Open that address in Google Chrome on the phone.
+ 2. Tap the three dots (top right) > "Install app" / "Add to Home screen" > Install.
+ 3. Open "SOT Billing" from the home screen.
+
+USING IT ON THE PHONE
+ - Bills are kept inside the app on that phone.
+ - Save PDF / Save as Excel  -> goes to the phone's Downloads folder.
+ - Share PDF / Share Excel   -> send directly to WhatsApp, Google Drive, Gmail.
+   (Easiest way to give a customer the invoice: Share PDF > WhatsApp.)
+ - Send on WhatsApp -> opens WhatsApp with the bill message.
+ - PDF link in WhatsApp: Settings > paste the Web app URL AND the secret key
+   (the SECRET line in "WhatsApp PDF link setup\SagaOfThreads-PDF-link.gs",
+   for example SOT-xxxxxxxxxxxxxxxx) > Save > Test connection.
+
+BACKUP - VERY IMPORTANT ON A PHONE
+ Settings > "Backup now" > save to Google Drive (or WhatsApp it to yourself)
+ at least once a week. The app reminds you when a backup is overdue.
+ If the app is uninstalled or Chrome data is cleared, the bills on the phone
+ are deleted - only a backup can bring them back (Settings > Restore backup).
+
+PHONE AND COMPUTER
+ The phone and the Windows computer keep separate data. To move bills from
+ one to the other: Backup on one > Restore backup on the other (restore only
+ adds/updates, it never deletes). Use one main device for billing so invoice
+ numbers stay in order.
+
+UPDATING THE APP LATER
+ Upload the new files to the same GitHub repository (replace). The phone
+ picks up the new version next time it opens with internet. Bills are kept.
+
+UNINSTALL
+ Long-press the SOT Billing icon > Uninstall (take a backup first!).
